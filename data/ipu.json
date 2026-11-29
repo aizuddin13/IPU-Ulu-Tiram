@@ -4,43 +4,13 @@
  "id_stesen": "CA33J",
  "jarak_km": 14.3,
  "negeri": "Johor",
- "dikemaskini": "2026-11-29T05:00:00+08:00",
+ "dikemaskini": "2026-11-29T10:00:00+08:00",
  "sumber": "APIMS, Jabatan Alam Sekitar",
  "tetingkap_dicuba": [
   "2026-11-23T23:00:00",
   "2026-11-28T12:00:00"
  ],
  "bacaan": [
-  {
-   "masa": "2026-11-22T06:00:00",
-   "ipu": 45,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-11-22T07:00:00",
-   "ipu": 47,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-11-22T08:00:00",
-   "ipu": 47,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-11-22T09:00:00",
-   "ipu": 49,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-11-22T10:00:00",
-   "ipu": 47,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
   {
    "masa": "2026-11-22T11:00:00",
    "ipu": 45,
@@ -1017,6 +987,36 @@
    "masa": "2026-11-29T05:00:00",
    "ipu": 44,
    "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-11-29T06:00:00",
+   "ipu": 45,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-11-29T07:00:00",
+   "ipu": 48,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-11-29T08:00:00",
+   "ipu": 50,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-11-29T09:00:00",
+   "ipu": 51,
+   "kategori": "Sederhana",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-11-29T10:00:00",
+   "ipu": 52,
+   "kategori": "Sederhana",
    "pencemar": "PM2.5"
   }
  ]
