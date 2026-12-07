@@ -1,6 +1,6 @@
 {
  "lokasi": "Johor Bahru",
- "dikemaskini": "2026-12-07T08:26:46+08:00",
+ "dikemaskini": "2026-12-07T16:45:47+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
   {
@@ -40,8 +40,8 @@
    "tarikh": "2026-12-10",
    "hari": "Khamis",
    "ringkasan": "Ribut petir di kebanyakan tempat",
-   "ringkasan_bila": "Sepanjang hari",
-   "pagi": "Hujan di beberapa tempat",
+   "ringkasan_bila": "Petang dan malam",
+   "pagi": "Tiada hujan",
    "petang": "Ribut petir di kebanyakan tempat",
    "malam": "Ribut petir di kebanyakan tempat",
    "suhu_min": 24,
@@ -78,7 +78,7 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Ribut petir di beberapa tempat",
    "suhu_min": 24,
-   "suhu_maks": 33
+   "suhu_maks": 32
   }
  ]
 }
