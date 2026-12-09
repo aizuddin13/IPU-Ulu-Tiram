@@ -1,40 +1,29 @@
 {
  "lokasi": "Johor Bahru",
- "dikemaskini": "2026-12-09T13:57:16+08:00",
+ "dikemaskini": "2026-12-10T05:27:12+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
   {
-   "tarikh": "2026-12-09",
-   "hari": "Rabu",
+   "tarikh": "2026-12-10",
+   "hari": "Khamis",
    "ringkasan": "Ribut petir di beberapa tempat",
    "ringkasan_bila": "Petang",
    "pagi": "Tiada hujan",
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 33
-  },
-  {
-   "tarikh": "2026-12-10",
-   "hari": "Khamis",
-   "ringkasan": "Ribut petir di beberapa tempat",
-   "ringkasan_bila": "Petang dan malam",
-   "pagi": "Tiada hujan",
-   "petang": "Ribut petir di beberapa tempat",
-   "malam": "Ribut petir di beberapa tempat",
-   "suhu_min": 24,
-   "suhu_maks": 33
+   "suhu_maks": 34
   },
   {
    "tarikh": "2026-12-11",
    "hari": "Jumaat",
    "ringkasan": "Ribut petir di kebanyakan tempat",
-   "ringkasan_bila": "Sepanjang hari",
-   "pagi": "Hujan di beberapa tempat",
+   "ringkasan_bila": "Petang",
+   "pagi": "Tiada hujan",
    "petang": "Ribut petir di kebanyakan tempat",
-   "malam": "Ribut petir di beberapa tempat",
+   "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 31
+   "suhu_maks": 34
   },
   {
    "tarikh": "2026-12-12",
@@ -45,29 +34,29 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 31
+   "suhu_maks": 34
   },
   {
    "tarikh": "2026-12-13",
    "hari": "Ahad",
    "ringkasan": "Ribut petir di beberapa tempat",
-   "ringkasan_bila": "Sepanjang hari",
+   "ringkasan_bila": "Pagi dan petang",
    "pagi": "Hujan di beberapa tempat",
    "petang": "Ribut petir di beberapa tempat",
-   "malam": "Ribut petir di beberapa tempat",
+   "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 32
+   "suhu_maks": 34
   },
   {
    "tarikh": "2026-12-14",
    "hari": "Isnin",
    "ringkasan": "Ribut petir di beberapa tempat",
-   "ringkasan_bila": "Sepanjang hari",
+   "ringkasan_bila": "Pagi dan petang",
    "pagi": "Hujan di beberapa tempat",
    "petang": "Ribut petir di beberapa tempat",
-   "malam": "Ribut petir di beberapa tempat",
+   "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 32
+   "suhu_maks": 34
   },
   {
    "tarikh": "2026-12-15",
@@ -78,7 +67,18 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Ribut petir di beberapa tempat",
    "suhu_min": 24,
-   "suhu_maks": 30
+   "suhu_maks": 34
+  },
+  {
+   "tarikh": "2026-12-16",
+   "hari": "Rabu",
+   "ringkasan": "Ribut petir di beberapa tempat",
+   "ringkasan_bila": "Pagi dan petang",
+   "pagi": "Hujan di beberapa tempat",
+   "petang": "Ribut petir di beberapa tempat",
+   "malam": "Tiada hujan",
+   "suhu_min": 24,
+   "suhu_maks": 34
   }
  ]
 }
