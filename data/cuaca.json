@@ -1,6 +1,6 @@
 {
  "lokasi": "Johor Bahru",
- "dikemaskini": "2026-12-14T02:06:46+08:00",
+ "dikemaskini": "2026-12-14T16:04:12+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
   {
@@ -12,18 +12,18 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 34
+   "suhu_maks": 32
   },
   {
    "tarikh": "2026-12-15",
    "hari": "Selasa",
    "ringkasan": "Ribut petir di kebanyakan tempat",
-   "ringkasan_bila": "Pagi dan petang",
+   "ringkasan_bila": "Sepanjang hari",
    "pagi": "Hujan di beberapa tempat",
    "petang": "Ribut petir di kebanyakan tempat",
-   "malam": "Tiada hujan",
+   "malam": "Ribut petir di beberapa tempat",
    "suhu_min": 24,
-   "suhu_maks": 34
+   "suhu_maks": 32
   },
   {
    "tarikh": "2026-12-16",
@@ -34,7 +34,7 @@
    "petang": "Ribut petir di kebanyakan tempat",
    "malam": "Ribut petir di beberapa tempat",
    "suhu_min": 24,
-   "suhu_maks": 34
+   "suhu_maks": 32
   },
   {
    "tarikh": "2026-12-17",
@@ -45,18 +45,18 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 34
+   "suhu_maks": 32
   },
   {
    "tarikh": "2026-12-18",
    "hari": "Jumaat",
    "ringkasan": "Ribut petir di beberapa tempat",
-   "ringkasan_bila": "Pagi dan petang",
+   "ringkasan_bila": "Sepanjang hari",
    "pagi": "Hujan di beberapa tempat",
    "petang": "Ribut petir di beberapa tempat",
-   "malam": "Tiada hujan",
+   "malam": "Ribut petir di beberapa tempat",
    "suhu_min": 24,
-   "suhu_maks": 34
+   "suhu_maks": 32
   },
   {
    "tarikh": "2026-12-19",
@@ -67,7 +67,18 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 34
+   "suhu_maks": 32
+  },
+  {
+   "tarikh": "2026-12-20",
+   "hari": "Ahad",
+   "ringkasan": "Ribut petir di beberapa tempat",
+   "ringkasan_bila": "Pagi dan petang",
+   "pagi": "Hujan di beberapa tempat",
+   "petang": "Ribut petir di beberapa tempat",
+   "malam": "Tiada hujan",
+   "suhu_min": 24,
+   "suhu_maks": 32
   }
  ]
 }
