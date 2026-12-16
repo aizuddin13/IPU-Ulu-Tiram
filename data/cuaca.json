@@ -1,38 +1,27 @@
 {
  "lokasi": "Johor Bahru",
- "dikemaskini": "2026-12-16T20:42:39+08:00",
+ "dikemaskini": "2026-12-17T05:51:30+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
-  {
-   "tarikh": "2026-12-16",
-   "hari": "Rabu",
-   "ringkasan": "Ribut petir menyeluruh",
-   "ringkasan_bila": "Sepanjang hari",
-   "pagi": "Hujan di beberapa tempat",
-   "petang": "Ribut petir menyeluruh",
-   "malam": "Ribut petir menyeluruh",
-   "suhu_min": 24,
-   "suhu_maks": 30
-  },
   {
    "tarikh": "2026-12-17",
    "hari": "Khamis",
    "ringkasan": "Ribut petir menyeluruh",
-   "ringkasan_bila": "Pagi dan petang",
+   "ringkasan_bila": "Sepanjang hari",
    "pagi": "Hujan menyeluruh",
    "petang": "Ribut petir menyeluruh",
-   "malam": "Tiada hujan",
+   "malam": "Ribut petir di beberapa tempat",
    "suhu_min": 24,
    "suhu_maks": 30
   },
   {
    "tarikh": "2026-12-18",
    "hari": "Jumaat",
-   "ringkasan": "Ribut petir di beberapa tempat",
+   "ringkasan": "Ribut petir di kebanyakan tempat",
    "ringkasan_bila": "Sepanjang hari",
    "pagi": "Hujan di beberapa tempat",
-   "petang": "Ribut petir di beberapa tempat",
-   "malam": "Ribut petir di beberapa tempat",
+   "petang": "Ribut petir di kebanyakan tempat",
+   "malam": "Ribut petir di kebanyakan tempat",
    "suhu_min": 24,
    "suhu_maks": 30
   },
@@ -56,7 +45,7 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 32
+   "suhu_maks": 30
   },
   {
    "tarikh": "2026-12-21",
@@ -67,7 +56,7 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 32
+   "suhu_maks": 30
   },
   {
    "tarikh": "2026-12-22",
@@ -77,6 +66,17 @@
    "pagi": "Hujan di beberapa tempat",
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Tiada hujan",
+   "suhu_min": 24,
+   "suhu_maks": 30
+  },
+  {
+   "tarikh": "2026-12-23",
+   "hari": "Rabu",
+   "ringkasan": "Ribut petir di beberapa tempat",
+   "ringkasan_bila": "Sepanjang hari",
+   "pagi": "Hujan di beberapa tempat",
+   "petang": "Ribut petir di beberapa tempat",
+   "malam": "Ribut petir di beberapa tempat",
    "suhu_min": 24,
    "suhu_maks": 32
   }
