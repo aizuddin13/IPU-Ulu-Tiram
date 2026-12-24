@@ -1,6 +1,6 @@
 {
  "lokasi": "Johor Bahru",
- "dikemaskini": "2026-12-25T03:01:28+08:00",
+ "dikemaskini": "2026-12-25T07:38:45+08:00",
  "sumber": "MET Malaysia melalui data.gov.my",
  "ramalan": [
   {
@@ -12,7 +12,7 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Ribut petir di beberapa tempat",
    "suhu_min": 24,
-   "suhu_maks": 32
+   "suhu_maks": 31
   },
   {
    "tarikh": "2026-12-26",
@@ -23,7 +23,7 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Ribut petir di kebanyakan tempat",
    "suhu_min": 24,
-   "suhu_maks": 32
+   "suhu_maks": 30
   },
   {
    "tarikh": "2026-12-27",
@@ -34,7 +34,7 @@
    "petang": "Ribut petir di beberapa tempat",
    "malam": "Tiada hujan",
    "suhu_min": 24,
-   "suhu_maks": 32
+   "suhu_maks": 30
   },
   {
    "tarikh": "2026-12-28",
@@ -62,10 +62,21 @@
    "tarikh": "2026-12-30",
    "hari": "Rabu",
    "ringkasan": "Ribut petir di beberapa tempat",
-   "ringkasan_bila": "Petang dan malam",
+   "ringkasan_bila": "Pagi dan petang",
+   "pagi": "Hujan di beberapa tempat",
+   "petang": "Ribut petir di beberapa tempat",
+   "malam": "Tiada hujan",
+   "suhu_min": 24,
+   "suhu_maks": 32
+  },
+  {
+   "tarikh": "2026-12-31",
+   "hari": "Khamis",
+   "ringkasan": "Ribut petir di beberapa tempat",
+   "ringkasan_bila": "Petang",
    "pagi": "Tiada hujan",
    "petang": "Ribut petir di beberapa tempat",
-   "malam": "Ribut petir di kebanyakan tempat",
+   "malam": "Tiada hujan",
    "suhu_min": 24,
    "suhu_maks": 32
   }
