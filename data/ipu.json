@@ -4,7 +4,7 @@
  "id_stesen": "CA33J",
  "jarak_km": 14.3,
  "negeri": "Johor",
- "dikemaskini": "2026-12-28T10:00:00+08:00",
+ "dikemaskini": "2026-12-28T19:00:00+08:00",
  "sumber": "APIMS, Jabatan Alam Sekitar",
  "tetingkap_dicuba": [
   "2026-12-23T01:00:00",
@@ -14,60 +14,6 @@
   "2026-12-28T07:00:00"
  ],
  "bacaan": [
-  {
-   "masa": "2026-12-21T11:00:00",
-   "ipu": 38,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-12-21T12:00:00",
-   "ipu": 40,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-12-21T13:00:00",
-   "ipu": 41,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-12-21T14:00:00",
-   "ipu": 41,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-12-21T15:00:00",
-   "ipu": 41,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-12-21T16:00:00",
-   "ipu": 42,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-12-21T17:00:00",
-   "ipu": 43,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-12-21T18:00:00",
-   "ipu": 45,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
-  {
-   "masa": "2026-12-21T19:00:00",
-   "ipu": 46,
-   "kategori": "Baik",
-   "pencemar": "PM2.5"
-  },
   {
    "masa": "2026-12-21T20:00:00",
    "ipu": 48,
@@ -1019,6 +965,60 @@
   {
    "masa": "2026-12-28T10:00:00",
    "ipu": 25,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-12-28T11:00:00",
+   "ipu": 27,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-12-28T12:00:00",
+   "ipu": 27,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-12-28T13:00:00",
+   "ipu": 29,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-12-28T14:00:00",
+   "ipu": 29,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-12-28T15:00:00",
+   "ipu": 29,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-12-28T16:00:00",
+   "ipu": 29,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-12-28T17:00:00",
+   "ipu": 30,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-12-28T18:00:00",
+   "ipu": 30,
+   "kategori": "Baik",
+   "pencemar": "PM2.5"
+  },
+  {
+   "masa": "2026-12-28T19:00:00",
+   "ipu": 31,
    "kategori": "Baik",
    "pencemar": "PM2.5"
   }
