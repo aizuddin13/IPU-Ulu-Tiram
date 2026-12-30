@@ -1,11 +1,11 @@
 {
- "dikemaskini": "2026-12-30T10:00:00+08:00",
+ "dikemaskini": "2026-12-30T17:00:00+08:00",
  "sumber": "APIMS, Jabatan Alam Sekitar",
  "stesen": [
   {
    "nama": "Larkin",
    "id": "CA33J",
-   "ipu": 32,
+   "ipu": 34,
    "jarak_km": 14.3,
    "kategori": "Baik",
    "pencemar": "PM2.5"
@@ -13,7 +13,7 @@
   {
    "nama": "Pasir Gudang",
    "id": "CA34J",
-   "ipu": 43,
+   "ipu": 44,
    "jarak_km": 16.3,
    "kategori": "Baik",
    "pencemar": "PM2.5"
@@ -29,7 +29,7 @@
   {
    "nama": "Kota Tinggi",
    "id": "CA36J",
-   "ipu": 24,
+   "ipu": 23,
    "jarak_km": 45.5,
    "kategori": "Baik",
    "pencemar": "PM2.5"
@@ -45,7 +45,7 @@
   {
    "nama": "Batu Pahat",
    "id": "CA31J",
-   "ipu": 26,
+   "ipu": 29,
    "jarak_km": 111.7,
    "kategori": "Baik",
    "pencemar": "PM2.5"
@@ -61,7 +61,7 @@
   {
    "nama": "Tangkak",
    "id": "CA66J",
-   "ipu": 34,
+   "ipu": 36,
    "jarak_km": 158.9,
    "kategori": "Baik",
    "pencemar": "PM2.5"
